@@ -93,6 +93,7 @@ socialServices:
   - "《Remote Sensing》 (MDPI) 2024- Guest Editor"
   - "《Land》 (MDPI) 2024-2025 Guest Editor"
   - "《International Journal of Environmental Research and Public Health》 (MDPI) 2023-2024 Guest Editor"
+  - "《Information Geography》 (Elsevier) 2026- 青年编委"
   - "《Human Settlements and Sustainability》 (Elsevier) 2025- 青年编委"
   - "《广州大学学报（自然科学版）》 2025- 青年编委"
   - "《地质灾害与环境保护》 2025- 青年编委"
